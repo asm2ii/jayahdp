@@ -1,0 +1,285 @@
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoccerNew – Game Bola Online | Dunia Sepak Bola Digital</title>
+    <meta name="description" content="SoccerNew adalah game bola online dengan sistem virtual. Tampilan menarik, mudah dimainkan, dan bisa diakses secara online." />
+    <meta name="robots" content="index, follow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg: #0b1020;
+        --card: #141b2d;
+        --accent: #00e5a0;
+        --accent2: #3b82f6;
+        --text: #e8eefc;
+        --muted: #9aa4bf;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: 'Inter', system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.7;
+        position: relative;
+        overflow-x: hidden;
+      }
+      /* Soccer-themed flow motion */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background: 
+          radial-gradient(circle at 15% 25%, rgba(0,229,160,0.1) 0%, transparent 40%),
+          radial-gradient(circle at 85% 75%, rgba(59,130,246,0.12) 0%, transparent 45%),
+          linear-gradient(180deg, #0b1020 0%, #0e1528 100%);
+        animation: flow 16s ease-in-out infinite alternate;
+      }
+      body::after {
+        content: "⚽";
+        position: fixed;
+        font-size: 120px;
+        opacity: 0.04;
+        z-index: -1;
+        animation: ballMove 22s linear infinite;
+        pointer-events: none;
+      }
+      @keyframes flow {
+        0% { transform: scale(1) translate(0, 0); }
+        100% { transform: scale(1.12) translate(-2%, 1.5%); }
+      }
+      @keyframes ballMove {
+        0% { top: 10%; left: -10%; transform: rotate(0deg); }
+        25% { top: 30%; left: 30%; }
+        50% { top: 60%; left: 70%; transform: rotate(180deg); }
+        75% { top: 40%; left: 50%; }
+        100% { top: 15%; left: 110%; transform: rotate(360deg); }
+      }
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px 80px;
+        position: relative;
+        z-index: 1;
+      }
+      header {
+        text-align: center;
+        padding: 40px 20px 20px;
+        position: relative;
+        z-index: 1;
+      }
+      h1 {
+        font-family: 'Orbitron', sans-serif;
+        font-size: clamp(2rem, 5vw, 3.2rem);
+        margin: 0 0 12px;
+        letter-spacing: -0.5px;
+        background: linear-gradient(90deg, var(--accent), var(--accent2));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .tagline {
+        font-size: 1.15rem;
+        color: var(--muted);
+        max-width: 560px;
+        margin: 0 auto 24px;
+      }
+      .banner {
+        width: 100%;
+        max-width: 900px;
+        height: 280px;
+        margin: 0 auto 32px;
+        border-radius: 16px;
+        background: linear-gradient(135deg, #1e3a5f, #0f2744);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--accent);
+        font-family: 'Orbitron', sans-serif;
+        font-size: 1.4rem;
+        border: 1px solid rgba(0,229,160,0.25);
+        overflow: hidden;
+        position: relative;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      }
+      .banner::before {
+        content: "⚽";
+        position: absolute;
+        font-size: 7rem;
+        opacity: 0.1;
+      }
+      .btn {
+        display: inline-block;
+        background: linear-gradient(90deg, var(--accent), #00c48c);
+        color: #0b1020;
+        font-weight: 600;
+        padding: 14px 32px;
+        border-radius: 999px;
+        text-decoration: none;
+        font-size: 1.05rem;
+        transition: transform 0.15s, box-shadow 0.15s;
+        box-shadow: 0 4px 20px rgba(0,229,160,0.25);
+      }
+      .btn:hover {
+        transform: translateY(-2px) scale(1.03);
+        box-shadow: 0 8px 28px rgba(0,229,160,0.4);
+      }
+      .cta-wrap {
+        text-align: center;
+        margin: 12px 0 40px;
+      }
+      h2 {
+        font-family: 'Orbitron', sans-serif;
+        font-size: 1.5rem;
+        margin: 3rem 0 1rem;
+        color: var(--accent);
+      }
+      h3 {
+        font-size: 1.15rem;
+        margin: 1.8rem 0 0.5rem;
+        color: #fff;
+      }
+      .card {
+        background: var(--card);
+        border-radius: 16px;
+        padding: 28px;
+        margin: 20px 0;
+        border: 1px solid rgba(255,255,255,0.06);
+        transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+        backdrop-filter: blur(4px);
+      }
+      .card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(0,229,160,0.35);
+        box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+      }
+      ul, ol { padding-left: 1.4rem; }
+      li { margin-bottom: 0.5rem; }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+        margin: 20px 0;
+      }
+      .feature {
+        background: #1a2338;
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid rgba(255,255,255,0.05);
+        transition: transform 0.2s, border-color 0.2s;
+      }
+      .feature:hover {
+        transform: translateY(-3px);
+        border-color: rgba(0,229,160,0.3);
+      }
+      .feature strong {
+        display: block;
+        color: var(--accent);
+        margin-bottom: 6px;
+        font-size: 1.05rem;
+      }
+      footer {
+        text-align: center;
+        padding: 40px 20px 60px;
+        color: #c5cee0;
+        font-size: 0.95rem;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        background: #0e1525;
+        position: relative;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>SoccerNew</h1>
+      <p class="tagline">Game bola online dengan sistem virtual. Tampilan menarik, mudah dipahami, dan langsung bisa dimainkan.</p>
+      <div class="banner">
+        Area Banner Game
+      </div>
+      <div class="cta-wrap">
+        <a href="https://domain-utama.com" class="btn" target="_blank" rel="noopener">Main di Domain Utama</a>
+		<a href="https://domain-utama.com" class="btn" target="_blank" rel="noopener">Main di Domain Utama</a>
+      </div>
+    </header>
+
+    <div class="container">
+      <section class="card">
+        <h2>Apa Itu SoccerNew?</h2>
+        <p>SoccerNew adalah permainan sepak bola digital yang berjalan secara online dengan sistem virtual. Game ini dirancang agar mudah diikuti, dengan visual yang jelas dan alur permainan yang tidak rumit. Pemain dapat mengaksesnya melalui tautan dan langsung memulai pertandingan.</p>
+      </section>
+
+      <section class="card">
+        <h2>Cara Bermain</h2>
+        <ol>
+          <li>Buka tautan SoccerNew yang tersedia.</li>
+          <li>Masuk ke dalam game (login atau buat akun jika diperlukan).</li>
+          <li>Pilih mode atau pertandingan yang ingin dimainkan.</li>
+          <li>Kendalikan pemain sesuai kontrol di dalam game.</li>
+          <li>Selesaikan pertandingan sesuai aturan sistem virtual.</li>
+        </ol>
+        <p>Alur dibuat sederhana agar pemain baru bisa langsung memahami cara bermain.</p>
+      </section>
+
+      <h2>Fitur Utama</h2>
+      <div class="features">
+        <div class="feature">
+          <strong>Tampilan Modern</strong>
+          Visual yang jelas dan mudah dibaca.
+        </div>
+        <div class="feature">
+          <strong>Sistem Virtual</strong>
+          Mengatur jalannya pertandingan secara otomatis.
+        </div>
+        <div class="feature">
+          <strong>Main Online</strong>
+          Bisa dimainkan secara online kapan saja.
+        </div>
+        <div class="feature">
+          <strong>Kontrol Mudah</strong>
+          Dirancang agar mudah dipahami pemula.
+        </div>
+        <div class="feature">
+          <strong>Akses Cepat</strong>
+          Langsung melalui tautan tanpa proses panjang.
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>Sistem Virtual</h2>
+        <p>Sistem virtual di SoccerNew menjadi mekanisme utama yang mengatur jalannya pertandingan. Sistem ini menentukan hasil dan alur permainan berdasarkan aturan yang sudah ditetapkan di dalam game, tanpa melibatkan pembayaran atau transaksi uang.</p>
+      </section>
+
+      <section class="card">
+        <h2>Cocok untuk Siapa?</h2>
+        <p>SoccerNew cocok untuk pemain yang mencari game bola online dengan tampilan sederhana dan alur yang mudah diikuti. Baik pemula maupun yang sudah sering bermain game bola bisa mencoba sistem virtualnya.</p>
+      </section>
+
+      <section class="card">
+        <h2>Pertanyaan yang Sering Muncul</h2>
+        <h3>Apa itu SoccerNew?</h3>
+        <p>SoccerNew adalah game bola online yang menggunakan sistem virtual dengan tampilan yang mudah dipahami.</p>
+
+        <h3>Bagaimana sistem virtualnya bekerja?</h3>
+        <p>Sistem virtual mengatur jalannya pertandingan dan hasil permainan berdasarkan aturan di dalam game, tanpa melibatkan pembayaran.</p>
+
+        <h3>Apakah perlu akun untuk bermain?</h3>
+        <p>Tergantung mode. Beberapa bisa langsung dimainkan, mode tertentu mungkin memerlukan login.</p>
+
+        <h3>Bisa dimainkan di perangkat apa?</h3>
+        <p>Bisa diakses melalui perangkat yang mendukung tautan SoccerNew, biasanya lewat browser.</p>
+
+        <h3>Apa bedanya dengan game bola online lain?</h3>
+        <p>Perbedaan utamanya ada pada sistem virtual dan tampilan yang dirancang lebih sederhana serta mudah diikuti.</p>
+      </section>
+    </div>
+
+    <footer>
+      SoccerNew – Dunia Sepak Bola Digital
+    </footer>
+  </body>
+</html>
