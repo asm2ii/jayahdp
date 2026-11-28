@@ -110,19 +110,19 @@
       }
 
       .container {
-        max-width: 900px;
-        margin: 0 auto;
-        padding: 40px 20px 80px;
-        position: relative;
-        z-index: 1;
-      }
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+    position: relative;
+    z-index: 1;
+}
 
       header {
-        text-align: center;
-        padding: 40px 20px 20px;
-        position: relative;
-        z-index: 1;
-      }
+    text-align: center;
+    padding: 20px 20px 0;
+    position: relative;
+    z-index: 1;
+}
 
       h1 {
         font-family: 'Orbitron', sans-serif;
@@ -147,7 +147,7 @@
         max-width: 900px;
         height: auto;
         aspect-ratio: 3 / 1;
-        margin: 0 auto 32px;
+        margin: 0 auto;
         border-radius: 16px;
         background: linear-gradient(135deg, #1e3a5f, #0f2744);
         display: flex;
@@ -170,17 +170,19 @@
       }
 
       .btn {
-        display: inline-block;
-        background: linear-gradient(90deg, var(--accent), #00c48c);
-        color: #0b1020;
-        font-weight: 600;
-        padding: 14px 32px;
-        border-radius: 999px;
-        text-decoration: none;
-        font-size: 1.05rem;
-        transition: transform 0.15s, box-shadow 0.15s;
-        box-shadow: 0 4px 20px rgba(0, 229, 160, 0.25);
-      }
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: linear-gradient(90deg, var(--accent), #00c48c);
+    color: #0b1020;
+    font-weight: 600;
+    padding: 14px 10px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 4px 20px rgba(0, 229, 160, 0.25);
+}
 
       .btn:hover {
         transform: translateY(-2px) scale(1.03);
@@ -188,9 +190,13 @@
       }
 
       .cta-wrap {
-        text-align: center;
-        margin: 12px 0 40px;
-      }
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    max-width: 900px;
+    gap: 10px;
+    margin: 10px auto 0;
+}
 
       h2 {
         font-family: 'Orbitron', sans-serif;
@@ -267,6 +273,9 @@
         position: relative;
         z-index: 1;
       }
+.container > .card:first-child {
+    margin-top: 0;
+}
     </style>
   </head>
   <body>
