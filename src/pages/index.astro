@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
@@ -5,18 +6,19 @@
     <title>JayaHDP - Game Sepak Bola Virtual Berbasis Online</title>
     <meta name="description" content="JayaHDP mengusung konsep game sepak bola virtual berbasis internet, meliputi sistem permainan digital, mekanisme interaksi serta akses online." />
     <meta name="robots" content="index, follow" />
-	<meta property="og:locale" content="id_ID" />
-	<meta property="og:site_name" content="JayaHDP" />
-	<meta property="og:title" content="JayaHDP - Game Sepak Bola Virtual Berbasis Online" />
-	<meta property="og:description" content="JayaHDP mengusung konsep game sepak bola virtual berbasis internet, meliputi sistem permainan digital, mekanisme interaksi serta akses online." />
-	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://jayahdp.vercel.app/" />
-	<meta property="og:image" content="https://jayahdp.info/assets/jayahdp.png" />
-	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content="JayaHDP - Game Sepak Bola Virtual Berbasis Online" />
-	<meta name="twitter:description" content="JayaHDP mengusung konsep game sepak bola virtual berbasis internet, meliputi sistem permainan digital, mekanisme interaksi serta akses online." />
-	<meta name="twitter:image" content="https://jayahdp.info/assets/jayahdp.png" />
-	<link rel="canonical" href="https://jayahdp.vercel.app/" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="JayaHDP" />
+    <meta property="og:title" content="JayaHDP - Game Sepak Bola Virtual Berbasis Online" />
+    <meta property="og:description" content="JayaHDP mengusung konsep game sepak bola virtual berbasis internet, meliputi sistem permainan digital, mekanisme interaksi serta akses online." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jayahdp.vercel.app/" />
+    <meta property="og:image" content="https://jayahdp.info/assets/jayahdp.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="JayaHDP - Game Sepak Bola Virtual Berbasis Online" />
+    <meta name="twitter:description" content="JayaHDP mengusung konsep game sepak bola virtual berbasis internet, meliputi sistem permainan digital, mekanisme interaksi serta akses online." />
+    <meta name="twitter:image" content="https://jayahdp.info/assets/jayahdp.png" />
+    <link rel="canonical" href="https://jayahdp.vercel.app/" />
+    <link rel="amphtml" href="https://jayahdp.info/amp1/" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,7 +31,11 @@
         --text: #e8eefc;
         --muted: #9aa4bf;
       }
-      * { box-sizing: border-box; }
+
+      * {
+        box-sizing: border-box;
+      }
+
       body {
         margin: 0;
         font-family: 'Inter', system-ui, sans-serif;
@@ -39,18 +45,20 @@
         position: relative;
         overflow-x: hidden;
       }
+
       /* Soccer-themed flow motion */
       body::before {
         content: "";
         position: fixed;
         inset: 0;
         z-index: -1;
-        background: 
-          radial-gradient(circle at 15% 25%, rgba(0,229,160,0.1) 0%, transparent 40%),
-          radial-gradient(circle at 85% 75%, rgba(59,130,246,0.12) 0%, transparent 45%),
+        background:
+          radial-gradient(circle at 15% 25%, rgba(0, 229, 160, 0.1) 0%, transparent 40%),
+          radial-gradient(circle at 85% 75%, rgba(59, 130, 246, 0.12) 0%, transparent 45%),
           linear-gradient(180deg, #0b1020 0%, #0e1528 100%);
         animation: flow 16s ease-in-out infinite alternate;
       }
+
       body::after {
         content: "⚽";
         position: fixed;
@@ -60,17 +68,47 @@
         animation: ballMove 22s linear infinite;
         pointer-events: none;
       }
+
       @keyframes flow {
-        0% { transform: scale(1) translate(0, 0); }
-        100% { transform: scale(1.12) translate(-2%, 1.5%); }
+        0% {
+          transform: scale(1) translate(0, 0);
+        }
+
+        100% {
+          transform: scale(1.12) translate(-2%, 1.5%);
+        }
       }
+
       @keyframes ballMove {
-        0% { top: 10%; left: -10%; transform: rotate(0deg); }
-        25% { top: 30%; left: 30%; }
-        50% { top: 60%; left: 70%; transform: rotate(180deg); }
-        75% { top: 40%; left: 50%; }
-        100% { top: 15%; left: 110%; transform: rotate(360deg); }
+        0% {
+          top: 10%;
+          left: -10%;
+          transform: rotate(0deg);
+        }
+
+        25% {
+          top: 30%;
+          left: 30%;
+        }
+
+        50% {
+          top: 60%;
+          left: 70%;
+          transform: rotate(180deg);
+        }
+
+        75% {
+          top: 40%;
+          left: 50%;
+        }
+
+        100% {
+          top: 15%;
+          left: 110%;
+          transform: rotate(360deg);
+        }
       }
+
       .container {
         max-width: 900px;
         margin: 0 auto;
@@ -78,12 +116,14 @@
         position: relative;
         z-index: 1;
       }
+
       header {
         text-align: center;
         padding: 40px 20px 20px;
         position: relative;
         z-index: 1;
       }
+
       h1 {
         font-family: 'Orbitron', sans-serif;
         font-size: clamp(2rem, 5vw, 3.2rem);
@@ -94,16 +134,19 @@
         -webkit-text-fill-color: transparent;
         background-clip: text;
       }
+
       .tagline {
         font-size: 1.15rem;
         color: var(--muted);
         max-width: 560px;
         margin: 0 auto 24px;
       }
+
       .banner {
         width: 100%;
         max-width: 900px;
-        height: 280px;
+        height: auto;
+        aspect-ratio: 3 / 1;
         margin: 0 auto 32px;
         border-radius: 16px;
         background: linear-gradient(135deg, #1e3a5f, #0f2744);
@@ -113,17 +156,19 @@
         color: var(--accent);
         font-family: 'Orbitron', sans-serif;
         font-size: 1.4rem;
-        border: 1px solid rgba(0,229,160,0.25);
+        border: 1px solid rgba(0, 229, 160, 0.25);
         overflow: hidden;
         position: relative;
-        box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
       }
+
       .banner::before {
         content: "⚽";
         position: absolute;
         font-size: 7rem;
         opacity: 0.1;
       }
+
       .btn {
         display: inline-block;
         background: linear-gradient(90deg, var(--accent), #00c48c);
@@ -134,72 +179,90 @@
         text-decoration: none;
         font-size: 1.05rem;
         transition: transform 0.15s, box-shadow 0.15s;
-        box-shadow: 0 4px 20px rgba(0,229,160,0.25);
+        box-shadow: 0 4px 20px rgba(0, 229, 160, 0.25);
       }
+
       .btn:hover {
         transform: translateY(-2px) scale(1.03);
-        box-shadow: 0 8px 28px rgba(0,229,160,0.4);
+        box-shadow: 0 8px 28px rgba(0, 229, 160, 0.4);
       }
+
       .cta-wrap {
         text-align: center;
         margin: 12px 0 40px;
       }
+
       h2 {
         font-family: 'Orbitron', sans-serif;
         font-size: 1.5rem;
         margin: 3rem 0 1rem;
         color: var(--accent);
       }
+
       h3 {
         font-size: 1.15rem;
         margin: 1.8rem 0 0.5rem;
         color: #fff;
       }
+
       .card {
         background: var(--card);
         border-radius: 16px;
         padding: 28px;
         margin: 20px 0;
-        border: 1px solid rgba(255,255,255,0.06);
+        border: 1px solid rgba(255, 255, 255, 0.06);
         transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
         backdrop-filter: blur(4px);
       }
+
       .card:hover {
         transform: translateY(-4px);
-        border-color: rgba(0,229,160,0.35);
-        box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+        border-color: rgba(0, 229, 160, 0.35);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
       }
-      ul, ol { padding-left: 1.4rem; }
-      li { margin-bottom: 0.5rem; }
+
+      ul,
+      ol {
+        padding-left: 1.4rem;
+      }
+
+      li {
+        margin-bottom: 0.5rem;
+      }
+
       .features {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
         gap: 16px;
         margin: 20px 0;
       }
+
       .feature {
         background: #1a2338;
         padding: 20px;
         border-radius: 12px;
-        border: 1px solid rgba(255,255,255,0.05);
+        border: 1px solid rgba(255, 255, 255, 0.05);
         transition: transform 0.2s, border-color 0.2s;
       }
+
       .feature:hover {
         transform: translateY(-3px);
-        border-color: rgba(0,229,160,0.3);
+        border-color: rgba(0, 229, 160, 0.3);
       }
+
       .feature strong {
         display: block;
         color: var(--accent);
         margin-bottom: 6px;
         font-size: 1.05rem;
       }
+
       footer {
         text-align: center;
         padding: 40px 20px 60px;
         color: #c5cee0;
         font-size: 0.95rem;
-        border-top: 1px solid rgba(255,255,255,0.1);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
         background: #0e1525;
         position: relative;
         z-index: 1;
@@ -208,90 +271,105 @@
   </head>
   <body>
     <header>
-      <h1>SoccerNew</h1>
-      <p class="tagline">Game bola online dengan sistem virtual. Tampilan menarik, mudah dipahami, dan langsung bisa dimainkan.</p>
       <div class="banner">
-  <img src="https://jayahdp.info/assets/jayahdp.png" alt="Jayahdp" style="width:100%; height:100%; object-fit:cover; border-radius:16px;" />
-</div>
-      <div class="cta-wrap">
-        <a href="https://domain-utama.com" class="btn" target="_blank" rel="noopener">Main di Domain Utama</a>
-		<a href="https://domain-utama.com" class="btn" target="_blank" rel="noopener">Main di Domain Utama</a>
+        <img src="https://jayahdp.info/assets/jayahdp.png" alt="JayaHDP - Platform Game Bola Online Berbasis Virtual" style="width:100%; height:100%; object-fit:contain; border-radius:16px;" />
+      </div>
+<div class="cta-wrap">
+        <a href="https://jayahdp.site/" class="btn" target="_blank" rel="noopener">LOGIN</a>
+        <a href="https://jayahdp.site/" class="btn" target="_blank" rel="noopener">DAFTAR</a>
       </div>
     </header>
-
-    <div class="container">
+    <main class="container">
       <section class="card">
-        <h2>Apa Itu SoccerNew?</h2>
-        <p>SoccerNew adalah permainan sepak bola digital yang berjalan secara online dengan sistem virtual. Game ini dirancang agar mudah diikuti, dengan visual yang jelas dan alur permainan yang tidak rumit. Pemain dapat mengaksesnya melalui tautan dan langsung memulai pertandingan.</p>
+        <h1>JayaHDP - Game Sepak Bola Virtual Berbasis Online</h1>
+        <p>JayaHDP merupakan platform game bola online berkonsep sepak bola virtual melalui pemanfaatan teknologi digital. Akses berbasis internet memungkinkan aktivitas permainan berlangsung dari berbagai lokasi tanpa keterikatan tempat. Konsep ini memperkenalkan cara berbeda dalam menikmati permainan bertema olahraga melalui perangkat elektronik.</p>
+
+		<p>Perkembangan industri game telah membawa sepak bola memasuki lingkungan digital. Popularitas olahraga tersebut turut melahirkan beragam konsep permainan, mulai dari simulasi pertandingan hingga aktivitas interaktif berbasis perangkat lunak. JayaHDP mengangkat tema serupa melalui pendekatan sistem virtual sebagai fondasi utama permainan.</p>
       </section>
-
       <section class="card">
-        <h2>Cara Bermain</h2>
+        <h2>Mengenal JayaHDP sebagai Platform Game Bola Online</h2>
+        <p><a href="#">JayaHDP</a> mengadaptasi konsep sepak bola ke dalam format permainan berbasis internet. Berbeda dari aktivitas olahraga konvensional, seluruh proses permainan virtual memanfaatkan teknologi komputer sebagai penggerak utama. Pengguna tidak memerlukan lapangan fisik untuk mengenal mekanisme permainan tersebut.</p>
+
+		<p>Transformasi sepak bola menuju ranah digital membuka perspektif baru terhadap perkembangan hiburan modern. Unsur olahraga, mekanisme permainan, serta pemrosesan informasi menjadi bagian penting dalam pembentukan lingkungan virtual.</p>
+
+		<p>Sebagai platform game bola online, JayaHDP mengedepankan konsep akses tanpa keterikatan lokasi. Ketersediaan jaringan internet menjadi faktor utama dalam menghubungkan perangkat pengguna menuju sistem permainan.</p>
+
+		<p>Karakteristik permainan virtual juga memberikan perbedaan mendasar dibandingkan pertandingan sepak bola sesungguhnya. Setiap aktivitas mengikuti konfigurasi perangkat lunak, bukan semata-mata kemampuan atlet atau kondisi lapangan. Perbedaan tersebut menjadi dasar untuk memahami identitas permainan sepak bola berbasis digital.</p>
+      </section>
+      <section class="card">
+        <h2>Cara Kerja Permainan Bola Online JayaHDP</h2>
+        <p>Permainan berbasis internet memiliki mekanisme tersendiri. Pemahaman mengenai fungsi antarmuka, aturan permainan, serta sistem virtual menjadi bagian penting dalam mengenali karakteristik sebuah platform.</p>
+        <p>Secara umum, penggunaan platform game bola online mencakup beberapa tahapan berikut:</p>
         <ol>
-          <li>Buka tautan SoccerNew yang tersedia.</li>
-          <li>Masuk ke dalam game (login atau buat akun jika diperlukan).</li>
-          <li>Pilih mode atau pertandingan yang ingin dimainkan.</li>
-          <li>Kendalikan pemain sesuai kontrol di dalam game.</li>
-          <li>Selesaikan pertandingan sesuai aturan sistem virtual.</li>
+          <li><strong>Akses platform:</strong> Membuka halaman JayaHDP melalui perangkat elektronik berkemampuan internet.</li>
+          <li><strong>Pengenalan antarmuka:</strong> Memahami susunan menu, fungsi navigasi, serta informasi seputar permainan.</li>
+          <li><strong>Pemahaman aturan:</strong> Mengenali ketentuan dasar setiap kategori sebelum melakukan aktivitas permainan.</li>
+          <li><strong>Pengenalan sistem:</strong> Mempelajari mekanisme virtual berdasarkan informasi resmi platform.</li>
+          <li><strong>Interaksi permainan:</strong> Mengikuti prosedur pengoperasian sesuai fungsi serta ketentuan masing-masing permainan.</li>
         </ol>
-        <p>Alur dibuat sederhana agar pemain baru bisa langsung memahami cara bermain.</p>
+        <p>Setiap tahapan mempunyai peran dalam membangun pemahaman terhadap lingkungan digital. Mengenali aturan sejak awal membantu pengguna membedakan fungsi permainan, proses interaksi, serta batasan penggunaan platform.</p>
+        <p>Prosedur penggunaan JayaHDP secara spesifik tetap mengikuti mekanisme resmi dari pengelola.</p>
       </section>
-
-      <h2>Fitur Utama</h2>
-      <div class="features">
-        <div class="feature">
-          <strong>Tampilan Modern</strong>
-          Visual yang jelas dan mudah dibaca.
-        </div>
-        <div class="feature">
-          <strong>Sistem Virtual</strong>
-          Mengatur jalannya pertandingan secara otomatis.
-        </div>
-        <div class="feature">
-          <strong>Main Online</strong>
-          Bisa dimainkan secara online kapan saja.
-        </div>
-        <div class="feature">
-          <strong>Kontrol Mudah</strong>
-          Dirancang agar mudah dipahami pemula.
-        </div>
-        <div class="feature">
-          <strong>Akses Cepat</strong>
-          Langsung melalui tautan tanpa proses panjang.
-        </div>
-      </div>
-
       <section class="card">
-        <h2>Sistem Virtual</h2>
-        <p>Sistem virtual di SoccerNew menjadi mekanisme utama yang mengatur jalannya pertandingan. Sistem ini menentukan hasil dan alur permainan berdasarkan aturan yang sudah ditetapkan di dalam game, tanpa melibatkan pembayaran atau transaksi uang.</p>
+        <h2>Fitur Utama dalam Konsep JayaHDP</h2>
+        <p>Perkembangan teknologi memungkinkan game bola online memiliki karakteristik berbeda dari permainan konvensional. JayaHDP membawa konsep sepak bola virtual sebagai identitas utama platform. Beberapa karakteristik mendasar dalam konsep tersebut meliputi:</p>
+        <div class="features">
+          <div class="feature">
+            <h3>Permainan Bertema Sepak Bola</h3>
+            <p>Sepak bola menjadi fondasi utama identitas JayaHDP. Popularitas olahraga ini memberikan konteks familiar bagi masyarakat, terutama penggemar permainan bertema kompetisi olahraga.</p>
+            <p>Adaptasi unsur sepak bola ke dalam lingkungan digital turut memperluas variasi hiburan berbasis teknologi.</p>
+          </div>
+          <div class="feature">
+            <h3>Teknologi Permainan Virtual</h3>
+            <p>Sistem virtual memungkinkan aktivitas permainan berlangsung tanpa membutuhkan pertandingan fisik. Perangkat lunak berperan dalam mengatur proses, mekanisme, serta representasi unsur permainan.</p>
+            <p>Teknologi tersebut menjadi pembeda antara aktivitas olahraga nyata maupun permainan berbasis komputer.</p>
+          </div>
+          <div class="feature">
+            <h3>Akses Online Tanpa Batasan Tempat</h3>
+            <p>Konsep berbasis internet memungkinkan akses dari berbagai lokasi. Pengguna tidak harus berada pada satu tempat khusus selama perangkat, jaringan, serta ketentuan wilayah mendukung penggunaan platform.</p>
+            <p>Fleksibilitas lokasi merupakan salah satu karakteristik utama perkembangan game online modern.</p>
+          </div>
+          <div class="feature">
+            <h3>Interaksi Berbasis Perangkat Elektronik</h3>
+            <p>Aktivitas permainan virtual melibatkan interaksi melalui perangkat elektronik. Antarmuka berfungsi sebagai penghubung antara pengguna serta sistem permainan.</p>
+            <p>Kompatibilitas perangkat, fungsi kontrol, maupun dukungan browser mengikuti spesifikasi teknis masing-masing platform.</p>
+          </div>
+        </div>
       </section>
-
       <section class="card">
-        <h2>Cocok untuk Siapa?</h2>
-        <p>SoccerNew cocok untuk pemain yang mencari game bola online dengan tampilan sederhana dan alur yang mudah diikuti. Baik pemula maupun yang sudah sering bermain game bola bisa mencoba sistem virtualnya.</p>
+        <h2>Memahami Sistem Virtual pada JayaHDP</h2>
+        <p>Istilah virtual merujuk pada representasi suatu aktivitas melalui teknologi komputer. Dalam industri game, konsep tersebut memungkinkan pembentukan lingkungan permainan tanpa membutuhkan objek fisik secara langsung.</p>
+        <p>Permainan sepak bola virtual dapat memanfaatkan berbagai komponen digital, seperti representasi pertandingan, pengolahan data, visualisasi objek, serta mekanisme interaksi. Seluruh komponen bekerja berdasarkan konfigurasi perangkat lunak.</p>
+        <p>JayaHDP mengusung pendekatan virtual sebagai dasar konsep permainan bola online. Mekanisme tersebut berbeda dari pertandingan sepak bola profesional. Kompetisi nyata dipengaruhi kemampuan pemain, strategi pelatih, kondisi lapangan, kebugaran atlet, hingga keputusan perangkat pertandingan.</p>
+        <p>Sebaliknya, aktivitas virtual mengikuti aturan pemrosesan sistem komputer. Hasil maupun jalannya permainan bergantung pada mekanisme teknologi terkait.</p>
+        <p>Pemahaman terhadap sistem virtual penting untuk menghindari kekeliruan dalam menafsirkan aktivitas permainan. Performa klub sepak bola nyata tidak selalu memiliki hubungan langsung terhadap hasil permainan virtual.</p>
+        <p>Algoritma, metode pemrosesan hasil, serta konfigurasi teknis JayaHDP perlu merujuk pada dokumentasi resmi platform agar informasi tetap akurat.</p>
       </section>
-
       <section class="card">
-        <h2>Pertanyaan yang Sering Muncul</h2>
-        <h3>Apa itu SoccerNew?</h3>
-        <p>SoccerNew adalah game bola online yang menggunakan sistem virtual dengan tampilan yang mudah dipahami.</p>
-
-        <h3>Bagaimana sistem virtualnya bekerja?</h3>
-        <p>Sistem virtual mengatur jalannya pertandingan dan hasil permainan berdasarkan aturan di dalam game, tanpa melibatkan pembayaran.</p>
-
-        <h3>Apakah perlu akun untuk bermain?</h3>
-        <p>Tergantung mode. Beberapa bisa langsung dimainkan, mode tertentu mungkin memerlukan login.</p>
-
-        <h3>Bisa dimainkan di perangkat apa?</h3>
-        <p>Bisa diakses melalui perangkat yang mendukung tautan SoccerNew, biasanya lewat browser.</p>
-
-        <h3>Apa bedanya dengan game bola online lain?</h3>
-        <p>Perbedaan utamanya ada pada sistem virtual dan tampilan yang dirancang lebih sederhana serta mudah diikuti.</p>
+        <h2>JayaHDP dalam Perkembangan Game Sepak Bola Digital</h2>
+        <p>Industri permainan digital terus mengalami perubahan seiring perkembangan perangkat komputer, smartphone, serta infrastruktur internet. Sepak bola menjadi salah satu tema populer berkat besarnya komunitas penggemar olahraga tersebut.</p>
+        <p>Kemunculan berbagai konsep permainan virtual memperlihatkan bagaimana teknologi mampu mengadaptasi aktivitas konvensional menjadi pengalaman digital. Masyarakat kini mengenal sepak bola melalui beragam media, mulai dari tayangan pertandingan, statistik olahraga, simulasi komputer, hingga game online.</p>
+        <p>JayaHDP mengambil tema sepak bola sebagai bagian dari konsep permainan berbasis virtual. Pendekatan tersebut menempatkan teknologi internet sebagai sarana utama dalam menghubungkan pengguna menuju lingkungan permainan.</p>
+        <p>Penggemar olahraga, pemain kasual, maupun pemerhati perkembangan teknologi dapat mengenal karakteristik permainan virtual melalui informasi mengenai mekanisme platform. Namun, kesesuaian penggunaan tetap bergantung pada jenis permainan, persyaratan usia, keamanan data pribadi, serta ketentuan hukum setempat.</p>
       </section>
-    </div>
-
-    <footer>
-      SoccerNew – Dunia Sepak Bola Digital
-    </footer>
+      <section class="card">
+        <h2>Pertanyaan Seputar JayaHDP</h2>
+        <h3>Apa itu JayaHDP?</h3>
+        <p>JayaHDP merupakan platform game bola online berkonsep sepak bola virtual. Aktivitas permainan memanfaatkan teknologi digital serta koneksi internet sebagai sarana utama.</p>
+        <h3>Bagaimana sistem permainan virtual JayaHDP bekerja?</h3>
+        <p>Sistem virtual memproses aktivitas permainan melalui perangkat lunak. Mekanisme interaksi, pengolahan data, serta hasil permainan mengikuti konfigurasi teknologi platform.</p>
+        <h3>Apakah JayaHDP bisa dimainkan melalui HP?</h3>
+        <p>Dukungan akses melalui smartphone bergantung pada kompatibilitas sistem operasi, browser, serta spesifikasi teknis JayaHDP.</p>
+        <h3>Apakah JayaHDP membutuhkan akun pengguna?</h3>
+        <p>Persyaratan akun mengikuti kebijakan akses resmi platform. Informasi mengenai registrasi maupun identitas pengguna perlu merujuk pada ketentuan pengelola.</p>
+        <h3>Apakah JayaHDP dapat diakses dari berbagai lokasi?</h3>
+        <p>Konsep game online memungkinkan akses dari berbagai lokasi selama tersedia jaringan internet, perangkat kompatibel, serta tidak terdapat pembatasan wilayah maupun hukum.</p>
+        <h3>Apa perbedaan JayaHDP dari game bola konvensional?</h3>
+        <p>JayaHDP mengangkat konsep sepak bola berbasis sistem virtual. Perbedaan spesifik terhadap game lainnya bergantung pada fitur, mekanisme interaksi, teknologi, serta aturan permainan masing-masing.</p>
+        <h3>Apakah permainan virtual menggunakan pertandingan sepak bola nyata?</h3>
+        <p>Permainan virtual tidak selalu melibatkan pertandingan sepak bola nyata. Mekanisme setiap permainan bergantung pada konfigurasi perangkat lunak serta sumber data apabila digunakan oleh sistem.</p>
+      </section>
+    </main>
+    <footer> JayaHDP – Dunia Sepak Bola Digital </footer>
   </body>
 </html>
