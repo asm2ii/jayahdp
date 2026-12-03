@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="google-site-verification" content="CYPel2h3SMSYqXzdhoNN0OIq_97bu5MukkE3fgyxMiA" />
-<meta name="google-site-verification" content="t-5yDG3DTvYUhIc3NKwSfHp-s7IBNCPibEzj2fL84ms" />
+	<meta name="google-site-verification" content="CYPel2h3SMSYqXzdhoNN0OIq_97bu5MukkE3fgyxMiA" />
+	<meta name="google-site-verification" content="t-5yDG3DTvYUhIc3NKwSfHp-s7IBNCPibEzj2fL84ms" />
     <title>JayaHDP - Game Sepak Bola Virtual Berbasis Online</title>
     <meta name="description" content="JayaHDP mengusung konsep game sepak bola virtual berbasis internet, meliputi sistem permainan digital, mekanisme interaksi serta akses online." />
     <meta name="robots" content="index, follow" />
@@ -20,9 +20,9 @@
     <meta name="twitter:description" content="JayaHDP mengusung konsep game sepak bola virtual berbasis internet, meliputi sistem permainan digital, mekanisme interaksi serta akses online." />
     <meta name="twitter:image" content="https://jayahdp.info/assets/jayahdp.png" />
     <link rel="canonical" href="https://jayahdp99.com/" />
-    <link rel="amphtml" href="https://jayahdp.info/amp1/" />
-<link rel="icon" type="image/png" href="/favicon.png" sizes="96x96">
-<link rel="apple-touch-icon" href="/favicon.png">
+	<link rel="amphtml" href="https://jayahdp.info/amp1/" />
+	<link rel="icon" type="image/png" href="/favicon.png" sizes="96x96">
+	<link rel="apple-touch-icon" href="/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -280,12 +280,117 @@
 .container > .card:first-child {
     margin-top: 10px;
 }
+
+/* Navigasi Website */
+.site-nav {
+    width: 100%;
+    max-width: 900px;
+    margin: 12px auto 0;
+    padding: 8px;
+    background: var(--card);
+    border: 1px solid rgba(0, 229, 160, 0.18);
+    border-radius: 12px;
+}
+
+.site-nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.site-nav li {
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav a {
+    display: block;
+    padding: 10px 18px;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
+}
+
+/* Hover Menu */
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    background: rgba(0, 229, 160, 0.1);
+    color: var(--accent);
+}
+
+/* Menu Aktif */
+.site-nav a.active,
+.site-nav a[aria-current="page"] {
+    background: linear-gradient(
+        90deg, var(--accent), #00c48c
+    );
+    color: var(--bg);
+}
+
+/* Tampilan Mobile */
+@media (max-width: 600px) {
+    .site-nav {
+        margin-top: 10px;
+        padding: 6px;
+    }
+
+    .site-nav ul {
+        gap: 4px;
+    }
+
+    .site-nav a {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .site-nav a {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+}
+
     </style>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N7MG84X4"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQXCMY6JCF"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-MQXCMY6JCF');
+    </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://jayahdp99.com/#website",
+      "url": "https://jayahdp99.com/",
+      "name": "JayaHDP",
+      "inLanguage": "id-ID"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jayahdp99.com/#webpage",
+      "url": "https://jayahdp99.com/",
+      "name": "JayaHDP - Game Sepak Bola Virtual Berbasis Online",
+      "isPartOf": {
+        "@id": "https://jayahdp99.com/#website"
+      },
+      "inLanguage": "id-ID"
+    }
+  ]
+}
 </script>
   </head>
   <body>
@@ -297,6 +402,27 @@
         <a href="https://jayahdp.site/" class="btn" target="_blank" rel="noopener">LOGIN</a>
         <a href="https://jayahdp.site/" class="btn" target="_blank" rel="noopener">DAFTAR</a>
       </div>
+
+<nav class="site-nav" aria-label="Navigasi utama">
+    <ul>
+        <li>
+            <a href="/" class="active" aria-current="page">Home</a>
+        </li>
+        <li>
+            <a href="/informasi/">Informasi</a>
+        </li>
+        <li>
+            <a href="/fitur/">Fitur</a>
+        </li>
+        <li>
+            <a href="/sistem/">Sistem</a>
+        </li>
+        <li>
+            <a href="/tentang-kami/">Tentang Kami</a>
+        </li>
+    </ul>
+</nav>
+
     </header>
     <main class="container">
       <section class="card">
