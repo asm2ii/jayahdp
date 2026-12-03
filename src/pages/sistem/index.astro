@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="CYPel2h3SMSYqXzdhoNN0OIq_97bu5MukkE3fgyxMiA" name="google-site-verification"/>
+<meta content="t-5yDG3DTvYUhIc3NKwSfHp-s7IBNCPibEzj2fL84ms" name="google-site-verification"/>
+<title>Sistem JayaHDP - Mekanisme dan Teknologi Permainan Virtual</title>
+<meta content="Mengenal sistem JayaHDP melalui pembahasan mekanisme permainan virtual, pemrosesan data digital, konektivitas jaringan serta teknologi berbasis internet." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="id_ID" property="og:locale"/>
+<meta content="JayaHDP" property="og:site_name"/>
+<meta content="Sistem JayaHDP - Mekanisme dan Teknologi Permainan Virtual" property="og:title"/>
+<meta content="Mengenal sistem JayaHDP melalui pembahasan mekanisme permainan virtual, pemrosesan data digital, konektivitas jaringan serta teknologi berbasis internet." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://jayahdp99.com/sistem/" property="og:url"/>
+<meta content="https://jayahdp.info/assets/jayahdp.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Sistem JayaHDP - Mekanisme dan Teknologi Permainan Virtual" name="twitter:title"/>
+<meta content="Mengenal sistem JayaHDP melalui pembahasan mekanisme permainan virtual, pemrosesan data digital, konektivitas jaringan serta teknologi berbasis internet." name="twitter:description"/>
+<meta content="https://jayahdp.info/assets/jayahdp.png" name="twitter:image"/>
+<link href="https://jayahdp99.com/sistem/" rel="canonical"/>
+<link href="/favicon.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="/favicon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+      :root {
+        --bg: #0b1020;
+        --card: #141b2d;
+        --accent: #00e5a0;
+        --accent2: #3b82f6;
+        --text: #e8eefc;
+        --muted: #9aa4bf;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'Inter', system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.7;
+        position: relative;
+        overflow-x: hidden;
+      }
+      /* Soccer-themed flow motion */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background:
+          radial-gradient(circle at 15% 25%, rgba(0, 229, 160, 0.1) 0%, transparent 40%),
+          radial-gradient(circle at 85% 75%, rgba(59, 130, 246, 0.12) 0%, transparent 45%),
+          linear-gradient(180deg, #0b1020 0%, #0e1528 100%);
+        animation: flow 16s ease-in-out infinite alternate;
+      }
+      body::after {
+        content: "⚽";
+        position: fixed;
+        font-size: 120px;
+        opacity: 0.04;
+        z-index: -1;
+        animation: ballMove 22s linear infinite;
+        pointer-events: none;
+      }
+      @keyframes flow {
+        0% {
+          transform: scale(1) translate(0, 0);
+        }
+        100% {
+          transform: scale(1.12) translate(-2%, 1.5%);
+        }
+      }
+      @keyframes ballMove {
+        0% {
+          top: 10%;
+          left: -10%;
+          transform: rotate(0deg);
+        }
+        25% {
+          top: 30%;
+          left: 30%;
+        }
+        50% {
+          top: 60%;
+          left: 70%;
+          transform: rotate(180deg);
+        }
+        75% {
+          top: 40%;
+          left: 50%;
+        }
+        100% {
+          top: 15%;
+          left: 110%;
+          transform: rotate(360deg);
+        }
+      }
+      .container {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+    position: relative;
+    z-index: 1;
+}
+      header {
+    text-align: center;
+    padding: 20px 20px 0;
+    position: relative;
+    z-index: 1;
+}
+      h1 {
+        font-family: 'Orbitron', sans-serif;
+        font-size: clamp(2rem, 5vw, 3.2rem);
+        margin: 0 0 12px;
+        letter-spacing: -0.5px;
+        background: linear-gradient(90deg, var(--accent), var(--accent2));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .tagline {
+        font-size: 1.15rem;
+        color: var(--muted);
+        max-width: 560px;
+        margin: 0 auto 24px;
+      }
+      .banner {
+        width: 100%;
+        max-width: 900px;
+        height: auto;
+        aspect-ratio: 3 / 1;
+        margin: 0 auto;
+        border-radius: 16px;
+        background: linear-gradient(135deg, #1e3a5f, #0f2744);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--accent);
+        font-family: 'Orbitron', sans-serif;
+        font-size: 1.4rem;
+        border: 1px solid rgba(0, 229, 160, 0.25);
+        overflow: hidden;
+        position: relative;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      }
+      .banner::before {
+        content: "⚽";
+        position: absolute;
+        font-size: 7rem;
+        opacity: 0.1;
+      }
+      .btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: linear-gradient(90deg, var(--accent), #00c48c);
+    color: #0b1020;
+    font-weight: 600;
+    padding: 14px 10px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 4px 20px rgba(0, 229, 160, 0.25);
+}
+      .btn:hover {
+        transform: translateY(-2px) scale(1.03);
+        box-shadow: 0 8px 28px rgba(0, 229, 160, 0.4);
+      }
+      .cta-wrap {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    max-width: 900px;
+    gap: 10px;
+    margin: 10px auto 0;
+}
+      h2 {
+        font-family: 'Orbitron', sans-serif;
+        font-size: 1.5rem;
+        margin: 3rem 0 1rem;
+        color: var(--accent);
+      }
+      h3 {
+        font-size: 1.15rem;
+        margin: 1.8rem 0 0.5rem;
+        color: #fff;
+      }
+      .card {
+        background: var(--card);
+        border-radius: 16px;
+        padding: 28px;
+        margin: 20px 0;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+        backdrop-filter: blur(4px);
+      }
+      .card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(0, 229, 160, 0.35);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+      }
+      ul,
+      ol {
+        padding-left: 1.4rem;
+      }
+      li {
+        margin-bottom: 0.5rem;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+        margin: 20px 0;
+      }
+      .feature {
+        background: #1a2338;
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        transition: transform 0.2s, border-color 0.2s;
+      }
+      .feature:hover {
+        transform: translateY(-3px);
+        border-color: rgba(0, 229, 160, 0.3);
+      }
+      .feature strong {
+        display: block;
+        color: var(--accent);
+        margin-bottom: 6px;
+        font-size: 1.05rem;
+      }
+      footer {
+        text-align: center;
+        padding: 40px 20px 60px;
+        color: #c5cee0;
+        font-size: 0.95rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background: #0e1525;
+        position: relative;
+        z-index: 1;
+      }
+.container > .card:first-child {
+    margin-top: 10px;
+}
+/* Navigasi Website */
+.site-nav {
+    width: 100%;
+    max-width: 900px;
+    margin: 12px auto 0;
+    padding: 8px;
+    background: var(--card);
+    border: 1px solid rgba(0, 229, 160, 0.18);
+    border-radius: 12px;
+}
+.site-nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.site-nav li {
+    margin: 0;
+    padding: 0;
+}
+.site-nav a {
+    display: block;
+    padding: 10px 18px;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
+}
+/* Hover Menu */
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    background: rgba(0, 229, 160, 0.1);
+    color: var(--accent);
+}
+/* Menu Aktif */
+.site-nav a.active,
+.site-nav a[aria-current="page"] {
+    background: linear-gradient(
+        90deg, var(--accent), #00c48c
+    );
+    color: var(--bg);
+}
+/* Tampilan Mobile */
+@media (max-width: 600px) {
+    .site-nav {
+        margin-top: 10px;
+        padding: 6px;
+    }
+    .site-nav ul {
+        gap: 4px;
+    }
+    .site-nav a {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+}
+@media (max-width: 360px) {
+    .site-nav a {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+}
+    
+.breadcrumb { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+.breadcrumb a, main a { color: var(--accent); }
+</style>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-MQXCMY6JCF"></script>
+<script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-MQXCMY6JCF');
+    </script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://jayahdp99.com/sistem/#webpage",
+      "url": "https://jayahdp99.com/sistem/",
+      "name": "Sistem JayaHDP - Mekanisme dan Teknologi Permainan Virtual",
+      "description": "Mengenal sistem JayaHDP melalui pembahasan mekanisme permainan virtual, pemrosesan data digital, konektivitas jaringan serta teknologi berbasis internet.",
+      "inLanguage": "id-ID",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://jayahdp99.com/#website",
+        "url": "https://jayahdp99.com/",
+        "name": "JayaHDP"
+      },
+      "breadcrumb": {
+        "@id": "https://jayahdp99.com/sistem/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://jayahdp99.com/sistem/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://jayahdp99.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistem",
+          "item": "https://jayahdp99.com/sistem/"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<header>
+<div class="banner">
+<img alt="JayaHDP" src="https://jayahdp.info/assets/jayahdp.png" style="width:100%; height:100%; object-fit:contain; border-radius:16px;"/>
+</div>
+<nav aria-label="Navigasi utama" class="site-nav">
+<ul>
+<li>
+<a href="/">Home</a>
+</li>
+<li>
+<a href="/informasi/">Informasi</a>
+</li>
+<li>
+<a href="/fitur/">Fitur</a>
+</li>
+<li>
+<a aria-current="page" class="active" href="/sistem/">Sistem</a>
+</li>
+<li>
+<a href="/tentang-kami/">Tentang Kami</a>
+</li>
+</ul>
+</nav>
+</header>
+<main class="container"><nav aria-label="Breadcrumb" class="breadcrumb"><a href="/">Home</a> / <span aria-current="page">Sistem</span></nav>
+<section class="card"><h1>Sistem JayaHDP: Mekanisme dan Teknologi Permainan Virtual</h1><p>Pembahasan sistem JayaHDP mencakup dua hal berbeda: teknologi halaman informasi jayahdp99.com serta mekanisme produk permainan virtual. Struktur website dapat diperiksa melalui kode HTML, tetapi arsitektur server permainan, algoritma hasil maupun penyedia perangkat lunaknya belum diketahui berdasarkan dokumentasi yang tersedia.</p><p>Halaman ini menerangkan prinsip kerja teknologi web serta konsep pemrosesan permainan virtual secara umum. Untuk mengenali ruang lingkup platform, pembaca dapat merujuk pada <a href="/informasi/">informasi JayaHDP</a>.</p></section>
+<section class="card"><h2>Hubungan Browser dan Server</h2><p>Ketika alamat website dibuka, browser mengirim permintaan melalui jaringan internet menuju server. Server dapat mengembalikan dokumen HTML, sedangkan browser membaca struktur tersebut untuk menampilkan teks, gambar, navigasi serta elemen visual lainnya.</p><p>Template jayahdp99.com menggunakan CSS untuk mengatur warna, ukuran komponen, animasi latar serta tampilan responsif. Gambar banner dan font berasal dari alamat eksternal sehingga pemuatannya turut bergantung pada ketersediaan sumber tersebut. Kode Google Analytics juga tercantum pada template, meskipun keberhasilan pengiriman data belum diuji.</p></section>
+<section class="card"><h2>Mekanisme Pemrosesan Permainan Virtual</h2><p>Secara umum, sistem permainan virtual memerlukan aturan, masukan, proses komputasi serta keluaran. Masukan dapat berupa tindakan pengguna atau data dari perangkat lunak. Sistem memproses masukan berdasarkan aturan sebelum menampilkan perubahan kondisi permainan.</p><div class="features"><div class="feature"><h3>Masukan Data</h3><p>Data awal menyediakan informasi untuk diproses, misalnya pilihan kontrol atau kondisi simulasi.</p></div><div class="feature"><h3>Proses Komputasi</h3><p>Perangkat lunak menjalankan instruksi sesuai rancangan algoritma serta aturan permainan.</p></div><div class="feature"><h3>Keluaran Sistem</h3><p>Hasil pemrosesan dapat ditampilkan melalui antarmuka berupa skor, animasi atau perubahan status.</p></div></div><p>Ketiga tahap tersebut merupakan model umum, bukan spesifikasi teknis JayaHDP. Metode penentuan hasil aktual belum dapat dipastikan.</p></section>
+<section class="card"><h2>Perbedaan Data Virtual dan Pertandingan Nyata</h2><p>Data pertandingan sepak bola nyata berasal dari kejadian olahraga, seperti gol, pelanggaran atau pergantian pemain. Sebaliknya, data simulasi dapat dihasilkan oleh perangkat lunak berdasarkan aturan tertentu. Sebagian produk juga dapat menggunakan data eksternal sebagai masukan.</p><p>Simulasi olahraga berbeda dari layanan taruhan atas hasil pertandingan nyata maupun virtual. Istilah virtual tidak membuktikan bahwa suatu produk bebas dari perjudian. Perjudian dilarang di Indonesia.</p></section>
+<section class="card"><h2>Konektivitas dan Ketersediaan Sistem</h2><p>Latensi jaringan, gangguan koneksi, kapasitas server serta ukuran aset dapat memengaruhi waktu respons layanan berbasis internet. Halaman informasi yang berhasil dimuat tidak membuktikan bahwa server permainan tersedia atau berfungsi pada saat bersamaan.</p><p>Klaim operasional 24 jam, kecepatan pemrosesan maupun tingkat ketersediaan membutuhkan hasil pengukuran. Informasi mengenai antarmuka website tersedia pada halaman <a href="/fitur/">fitur JayaHDP</a>.</p></section>
+<section class="card"><h2>Dokumentasi Teknis dan Transparansi Sistem</h2><p>Penjelasan teknis suatu produk idealnya mencantumkan penyedia perangkat lunak, aturan permainan, metode penentuan hasil, kebutuhan perangkat serta kebijakan pengelolaan data. Apabila terdapat mekanisme acak, informasi mengenai pengujian independen juga relevan untuk menilai klaim keandalan.</p><p>Dokumentasi tersebut belum tersedia dalam materi yang digunakan untuk menyusun halaman ini. Karena itu, tidak ada klaim mengenai sertifikasi, algoritma tertentu, keamanan mutlak atau jaminan hasil. Ruang lingkup informasi website dijelaskan pada halaman <a href="/tentang-kami/">Tentang Kami</a>.</p></section></main>
+<footer> JayaHDP – Dunia Sepak Bola Digital </footer>
+</body>
+</html>
